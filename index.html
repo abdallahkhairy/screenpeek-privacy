@@ -28,7 +28,7 @@
 <body>
 
 <h1>Privacy Policy — ScreenPeek</h1>
-<p class="updated">Last updated: 18 September 2026</p>
+<p class="updated">Last updated: 13 December 2026</p>
 
 <p class="lede">ScreenPeek is an Android app that watches your phone's front camera while you use it
 and alerts you when someone other than you appears to be looking at your screen.</p>
@@ -38,8 +38,10 @@ and alerts you when someone other than you appears to be looking at your screen.
   <li><strong>Your camera images never leave your device.</strong> Face detection runs entirely on
       your phone, and snapshots are stored only in the app's own storage.</li>
   <li><strong>The app shows banner advertisements</strong> supplied by Google AdMob. AdMob collects
-      advertising data, described below. This is the only part of ScreenPeek that sends anything
-      over the internet.</li>
+      advertising data, described below.</li>
+  <li><strong>Google libraries inside the app send basic diagnostic data</strong> (device model,
+      Android version, error codes) to Google. Together with ads, this is the only data ScreenPeek
+      sends over the internet.</li>
   <li>There are no accounts, and we operate no servers of our own. We never receive your photos.</li>
 </ul>
 
@@ -47,6 +49,10 @@ and alerts you when someone other than you appears to be looking at your screen.
 <p>ScreenPeek analyses frames from the front camera to detect faces. Analysis happens
 <strong>on your device</strong> using a face-detection model bundled inside the app. No frame is
 uploaded, and detection works with the phone offline or in airplane mode.</p>
+
+<p>The face-detection library is Google ML Kit. To measure its performance, ML Kit may send
+Google basic diagnostic data: device model, Android version, app version and error codes. It never
+sends camera frames, faces or photos.</p>
 
 <p>Most frames are examined and discarded immediately. A photo is saved <strong>only</strong> when
 the app confirms that a second face has been looking at your screen for about a second.</p>
@@ -73,6 +79,7 @@ gallery are <strong>not</strong> removed by uninstalling — delete those from y
   <li>Your device's <strong>advertising ID</strong> (a resettable identifier)</li>
   <li><strong>Device information</strong> such as model, operating-system version and language</li>
   <li><strong>Ad interaction data</strong> such as impressions and clicks</li>
+  <li><strong>Diagnostic data</strong> such as crash and performance information about the ads component</li>
   <li><strong>Coarse location</strong> derived from your IP address (country or region level, not precise location)</li>
 </ul>
 
